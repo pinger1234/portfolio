@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aimé KOUASSI – Ingénieur agronome, données &amp; SIG</title>
+<meta name="description" content="Portfolio de KOUASSI Kouadio Aimé, ingénieur agronome agro-pédologue (INP-HB) : terrain, sciences du sol, télédétection, SIG, collecte et analyse de données, développement Python.">
+<meta property="og:title" content="Aimé KOUASSI – Ingénieur agronome">
+<meta property="og:description" content="Agronomie, sciences du sol, SIG, télédétection et données.">
+<meta property="og:image" content="assets/photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e5631'/%3E%3Cpath d='M32 50C18 42 16 26 22 14c10 6 18 14 10 36zm0 0c14-8 16-24 10-36-10 6-18 14-10 36z' fill='%238bbf5a'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0d1510; --bg2: #121d16; --card: #16241b; --line: #24392b;
+    --text: #e7efe9; --muted: #9db3a4; --green: #8bbf5a; --green2: #2f8f4e; --soil: #c58b4e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* nav */
+  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(12px); background: rgba(13,21,16,.78); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 800; letter-spacing: .5px; }
+  .logo span { color: var(--green); }
+  .links { display: flex; gap: 26px; font-size: .93rem; color: var(--muted); }
+  .links a:hover { color: var(--text); }
+  .menu { display: none; background: none; border: 0; color: var(--text); font-size: 1.5rem; cursor: pointer; }
+
+  /* hero */
+  .hero { position: relative; overflow: hidden; padding: 96px 0 84px; }
+  .hero::before { content: ""; position: absolute; inset: -40% -10% auto auto; width: 720px; height: 720px;
+    background: radial-gradient(circle, rgba(47,143,78,.35), transparent 62%); pointer-events: none; }
+  .hero::after { content: ""; position: absolute; inset: auto auto -50% -15%; width: 620px; height: 620px;
+    background: radial-gradient(circle, rgba(197,139,78,.18), transparent 60%); pointer-events: none; }
+  .hero .wrap { position: relative; display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; align-items: center; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .85rem; color: var(--green); border: 1px solid var(--line);
+    padding: 6px 12px; border-radius: 999px; background: rgba(139,191,90,.06); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(139,191,90,.2); }
+  h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.1; margin: 18px 0 14px; letter-spacing: -1px; }
+  h1 em { font-style: normal; background: linear-gradient(90deg, var(--green), #d6e9a8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { font-size: 1.12rem; color: var(--muted); max-width: 560px; }
+  .roles { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 30px; }
+  .chip { font-size: .82rem; padding: 5px 11px; border-radius: 8px; background: var(--card); border: 1px solid var(--line); color: var(--text); }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: .95rem; transition: .2s; }
+  .btn.primary { background: var(--green); color: #0d1510; }
+  .btn.primary:hover { background: #a6d374; transform: translateY(-2px); }
+  .btn.ghost { border: 1px solid var(--line); }
+  .btn.ghost:hover { border-color: var(--green); }
+  .portrait { position: relative; justify-self: center; }
+  .portrait img { width: 300px; height: 340px; object-fit: cover; object-position: center 30%; border-radius: 28px; display: block;
+    border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  .badge { position: absolute; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; font-size: .8rem;
+    box-shadow: 0 12px 30px rgba(0,0,0,.35); }
+  .badge b { display: block; font-size: 1.25rem; color: var(--green); }
+  .b1 { left: -46px; bottom: 34px; } .b2 { right: -36px; top: 30px; }
+
+  /* sections */
+  section { padding: 84px 0; }
+  section.alt { background: var(--bg2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .head { margin-bottom: 40px; }
+  .head small { color: var(--green); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .78rem; }
+  .head h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-top: 6px; letter-spacing: -.5px; }
+  .head p { color: var(--muted); max-width: 640px; margin-top: 10px; }
+
+  .about { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  .about p { color: var(--muted); margin-bottom: 14px; }
+  .about p strong { color: var(--text); }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .stat b { font-size: 1.9rem; color: var(--green); display: block; line-height: 1.1; }
+  .stat span { color: var(--muted); font-size: .9rem; }
+
+  /* timeline */
+  .tl { position: relative; padding-left: 30px; }
+  .tl::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--green), var(--line)); }
+  .job { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; margin-bottom: 18px; transition: .2s; }
+  .job:hover { border-color: #3a5a44; transform: translateX(4px); }
+  .job::before { content: ""; position: absolute; left: -30px; top: 26px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 3px solid var(--green); }
+  .job .top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; }
+  .job h3 { font-size: 1.08rem; }
+  .job .when { color: var(--green); font-size: .85rem; font-weight: 600; }
+  .job .org { color: var(--muted); font-size: .92rem; margin: 2px 0 10px; }
+  .job ul { padding-left: 18px; color: #c9d6cd; font-size: .93rem; }
+  .job li { margin-bottom: 3px; }
+
+  /* projects */
+  .filters { display: flex; gap: 8px; margin-bottom: 26px; flex-wrap: wrap; }
+  .filters button { background: var(--card); color: var(--muted); border: 1px solid var(--line); padding: 8px 16px; border-radius: 999px; cursor: pointer; font: inherit; font-size: .88rem; }
+  .filters button.on { background: var(--green); color: #0d1510; border-color: var(--green); font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; transition: .25s; }
+  .card:hover { transform: translateY(-5px); border-color: #3a5a44; box-shadow: 0 20px 40px rgba(0,0,0,.3); }
+  .card .ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 1.35rem; margin-bottom: 16px; background: rgba(139,191,90,.12); }
+  .card.dev .ico { background: rgba(110,160,255,.12); }
+  .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: .92rem; flex: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 0; }
+  .tags span { font-size: .74rem; padding: 3px 9px; border-radius: 6px; background: rgba(255,255,255,.05); color: #c9d6cd; }
+  .card a.more { margin-top: 16px; color: var(--green); font-weight: 600; font-size: .9rem; }
+  .card a.more:hover { text-decoration: underline; }
+  .card.hide { display: none; }
+
+  /* skills */
+  .skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .sk { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .sk h3 { font-size: 1rem; margin-bottom: 12px; display: flex; gap: 8px; align-items: center; }
+  .sk ul { list-style: none; }
+  .sk li { color: #c9d6cd; font-size: .9rem; padding: 6px 0; border-bottom: 1px dashed var(--line); }
+  .sk li:last-child { border: 0; }
+
+  /* education */
+  .edu { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .ed { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .ed .when { color: var(--green); font-size: .85rem; font-weight: 600; }
+  .ed h3 { font-size: 1.02rem; margin: 4px 0; }
+  .ed p { color: var(--muted); font-size: .9rem; }
+
+  /* contact */
+  .contact { text-align: center; background: linear-gradient(135deg, #1e5631, #16241b); border: 1px solid #2f5a3b; border-radius: 24px; padding: 56px 24px; }
+  .contact h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 10px; }
+  .contact p { color: #cfe1d4; margin-bottom: 26px; }
+  .contact .btns { justify-content: center; }
+
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 36px 0; }
+
+  .reveal { opacity: 0; transform: translateY(18px); transition: .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 900px) {
+    .hero .wrap, .about { grid-template-columns: 1fr; }
+    .portrait { order: -1; }
+    .grid { grid-template-columns: 1fr 1fr; }
+    .skills { grid-template-columns: 1fr 1fr; }
+    .b1 { left: -10px; } .b2 { right: -10px; }
+  }
+  @media (max-width: 640px) {
+    .links { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg2); border-bottom: 1px solid var(--line); }
+    .links.open { display: flex; }
+    .links a { padding: 14px 24px; border-top: 1px solid var(--line); }
+    .menu { display: block; }
+    .grid, .skills, .edu, .stats { grid-template-columns: 1fr; }
+    .portrait img { width: 240px; height: 270px; }
+    section { padding: 64px 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Aimé<span>.</span>KOUASSI</a>
+    <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <div class="links" onclick="this.classList.remove('open')">
+      <a href="#apropos">À propos</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Disponible pour de nouvelles opportunités</span>
+      <h1>KOUASSI Kouadio Aimé,<br><em>ingénieur agronome</em></h1>
+      <p class="lead">Agro-pédologue diplômé de l'INP-HB. Je relie le terrain, les sciences du sol et la donnée pour aider les producteurs à améliorer leurs rendements.</p>
+      <div class="roles">
+        <span class="chip">🌱 Agronomie &amp; pédologie</span>
+        <span class="chip">🛰️ Télédétection &amp; SIG</span>
+        <span class="chip">📊 Collecte &amp; analyse de données</span>
+        <span class="chip">🐍 Développement Python</span>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="assets/CV-KOUASSI-Kouadio-Aime.pdf" download>⬇ Télécharger mon CV</a>
+        <a class="btn ghost" href="#contact">Me contacter →</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="assets/photo.jpg" alt="Portrait de KOUASSI Kouadio Aimé">
+      <div class="badge b1"><b>4+ ans</b>d'expérience terrain</div>
+      <div class="badge b2"><b>Bac+5</b>Ingénieur INP-HB</div>
+    </div>
+  </div>
+</header>
+
+<section id="apropos" class="alt">
+  <div class="wrap">
+    <div class="head reveal"><small>À propos</small><h2>Du sol à la donnée</h2></div>
+    <div class="about">
+      <div class="reveal">
+        <p>Je suis <strong>ingénieur agronome, analyste de données et développeur</strong>. Sur le web, on me connaît aussi sous le pseudonyme <strong>@pinger</strong>.</p>
+        <p>Je m'intéresse aux <strong>sciences du sol</strong>, à la vie en milieu rural et aux technologies de l'information appliquées à l'agriculture : <strong>drones, capteurs, SIG, télédétection et robotique</strong>.</p>
+        <p>Mon objectif : progresser en relevant de nouveaux défis, produire un travail de qualité, m'épanouir intellectuellement et partager les connaissances que j'acquiers.</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><b>5</b><span>expériences professionnelles</span></div>
+        <div class="stat"><b>4</b><span>cultures suivies : coton, riz, café, maïs</span></div>
+        <div class="stat"><b>Bac+5</b><span>DAA, agro-pédologie, mention Bien</span></div>
+        <div class="stat"><b>ABCDE</b><span>permis de conduire</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="parcours">
+  <div class="wrap">
+    <div class="head reveal"><small>Parcours</small><h2>Expériences professionnelles</h2></div>
+    <div class="tl">
+      <div class="job reveal">
+        <div class="top"><h3>Data Officer (Suivi &amp; Évaluation)</h3><span class="when">Depuis sept. 2026</span></div>
+        <div class="org">Destination Avenir Durable (DAD) · Abidjan</div>
+        <ul>
+          <li>Digitalisation des formulaires de collecte et formation des agents de collecte</li>
+          <li>Contrôle et apurement des données collectées</li>
+          <li>Analyse des données suivant les indicateurs clés de performance (KPI)</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3>Chef de Zone</h3><span class="when">Mars 2024 – sept. 2026</span></div>
+        <div class="org">Ivoire Coton · Dianra</div>
+        <ul>
+          <li>Coordination et supervision des activités agricoles de la zone cotonnière</li>
+          <li>Encadrement et formation des producteurs aux bonnes pratiques et à l'amélioration des rendements</li>
+          <li>Management des équipes d'agents de terrain (conseillers agricoles)</li>
+          <li>Appui aux organisations de producteurs, suivi de la collecte et de la commercialisation du coton graine</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3>Chargé de programme riz</h3><span class="when">Oct. 2023 – mars 2024</span></div>
+        <div class="org">Locagri SARL · Abidjan</div>
+        <ul>
+          <li>Analyse des indices de végétation (NDVI, EVI, OSAVI) à partir d'images satellites</li>
+          <li>Détection des stress hydriques et carences par télédétection ; cartes thématiques et interactives</li>
+          <li>Outils Python de traitement des données géospatiales ; formation des équipes au GPS et à la télédétection</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3>Assistant de recherche – Santé des sols sous caféier</h3><span class="when">Avr. – sept. 2023</span></div>
+        <div class="org">Centre de R&amp;D Nestlé · Zambakro, Yamoussoukro</div>
+        <ul>
+          <li>Évaluations de la structure des sols (VESS) dans les régions de Daloa et Man</li>
+          <li>Analyses visuelles des sols, prélèvements et caractérisation des pratiques paysannes</li>
+          <li>Suivi d'essais agronomiques et rédaction de rapports techniques</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><h3>Assistant coordinateur – Projet NUTCAT</h3><span class="when">Mars – déc. 2022</span></div>
+        <div class="org">African Plant Nutrition Institute (APNI) · Yamoussoukro et région du Poro</div>
+        <ul>
+          <li>Mise en place et suivi d'essais agronomiques en milieu paysan sur le maïs</li>
+          <li>Collecte et analyse de données agronomiques et pédologiques</li>
+          <li>Stage de fin d'études : rendement du maïs selon les pratiques de gestion du sol et de la culture</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projets" class="alt">
+  <div class="wrap">
+    <div class="head reveal"><small>Portfolio</small><h2>Projets</h2><p>Études de terrain en agronomie et en pédologie, et outils numériques que je développe.</p></div>
+    <div class="filters reveal">
+      <button class="on" data-f="all">Tous</button>
+      <button data-f="agro">🌱 Agronomie &amp; sols</button>
+      <button data-f="dev">💻 Informatique</button>
+    </div>
+    <div class="grid">
+      <article class="card agro reveal">
+        <div class="ico">🌽</div>
+        <h3>Rendement du maïs dans le Poro</h3>
+        <p>Étude de la variabilité du rendement du maïs entre sites selon deux pratiques agricoles, avec l'APNI. Le rendement est étroitement lié à la qualité du sol et aux pratiques culturales.</p>
+        <div class="tags"><span>Essais en milieu paysan</span><span>Fertilité des sols</span><span>APNI</span></div>
+        <a class="more" href="https://apni.net/fr/" target="_blank" rel="noopener">African Plant Nutrition Institute →</a>
+      </article>
+      <article class="card agro reveal">
+        <div class="ico">☕</div>
+        <h3>Santé des sols sous caféier</h3>
+        <p>Évaluation de la santé des sols avec les méthodes BIOFUNCTOOL. Les tests VESS servent à classer la qualité structurale des sols des parcelles de café.</p>
+        <div class="tags"><span>VESS</span><span>BIOFUNCTOOL</span><span>Nestlé R&amp;D</span></div>
+        <a class="more" href="https://www.nestle-cwa.com/en/nestl%C3%A9-research-development-centre-c%C3%B4te-d%E2%80%99ivoire" target="_blank" rel="noopener">Centre R&amp;D Nestlé →</a>
+      </article>
+      <article class="card agro reveal">
+        <div class="ico">🛰️</div>
+        <h3>Suivi du riz par satellite</h3>
+        <p>Suivi de la croissance du riz par indices de végétation, détection des zones de stress et production de cartes d'aide à la décision pour les parcelles.</p>
+        <div class="tags"><span>NDVI · EVI · OSAVI</span><span>SIG</span><span>Python</span></div>
+      </article>
+      <article class="card dev reveal">
+        <div class="ico">📋</div>
+        <h3>excel2suso</h3>
+        <p>Crée et met à jour un questionnaire Survey Solutions à partir d'un fichier Excel : sections, rosters, questions, catégories, règles et traductions, sans saisie manuelle. Application de bureau, application web et extension de navigateur.</p>
+        <div class="tags"><span>Python</span><span>PySide6</span><span>Pyodide</span><span>Survey Solutions</span></div>
+        <a class="more" href="https://github.com/pinger1234/excel2suso" target="_blank" rel="noopener">Voir sur GitHub →</a>
+      </article>
+      <article class="card dev reveal">
+        <div class="ico">🗺️</div>
+        <h3>Mini_SIG</h3>
+        <p>Application de conversion de fichiers CSV en GeoJSON et d'affichage de couches GeoJSON.</p>
+        <div class="tags"><span>Python</span><span>GeoJSON</span><span>SIG</span></div>
+        <a class="more" href="https://github.com/pinger1234/Mini_SIG" target="_blank" rel="noopener">Voir sur GitHub →</a>
+      </article>
+      <article class="card dev reveal">
+        <div class="ico">🔎</div>
+        <h3>Trouve-le</h3>
+        <p>Application communautaire pour déclarer et retrouver des objets perdus : comptes vérifiés par e-mail, recherche dans les déclarations et mise en contact.</p>
+        <div class="tags"><span>Flask</span><span>HTML/CSS/JS</span><span>Deta</span></div>
+        <a class="more" href="https://github.com/pinger1234/TROUVE-LE" target="_blank" rel="noopener">Voir sur GitHub →</a>
+      </article>
+      <article class="card dev reveal">
+        <div class="ico">⌨️</div>
+        <h3>Clavier</h3>
+        <p>Jeu de frappe et de mémorisation multijoueur en réseau local, avec profils, scores et récompenses conservés dans SQLite.</p>
+        <div class="tags"><span>Python</span><span>SQLite</span><span>JavaScript</span></div>
+        <a class="more" href="https://github.com/pinger1234/Clavier" target="_blank" rel="noopener">Voir sur GitHub →</a>
+      </article>
+      <article class="card dev reveal">
+        <div class="ico">🌙</div>
+        <h3>Sweet Dream</h3>
+        <p>Site web réalisé avec Google Sites.</p>
+        <div class="tags"><span>Web</span></div>
+        <a class="more" href="https://sites.google.com/view/sweety-dreams/accueil" target="_blank" rel="noopener">Voir le site →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="competences">
+  <div class="wrap">
+    <div class="head reveal"><small>Compétences</small><h2>Ma boîte à outils</h2></div>
+    <div class="skills">
+      <div class="sk reveal"><h3>🌱 Agronomie</h3><ul>
+        <li>Encadrement des producteurs</li><li>Itinéraires techniques</li><li>Essais agronomiques</li><li>Fertilité &amp; santé des sols (VESS)</li></ul></div>
+      <div class="sk reveal"><h3>🛰️ SIG &amp; télédétection</h3><ul>
+        <li>Analyse spatiale</li><li>NDVI, EVI, OSAVI</li><li>Cartographie thématique</li><li>GPS</li></ul></div>
+      <div class="sk reveal"><h3>📊 Données</h3><ul>
+        <li>Survey Solutions</li><li>ODK / KoboToolbox</li><li>Apurement &amp; analyse</li><li>Suivi des KPI</li></ul></div>
+      <div class="sk reveal"><h3>💻 Développement</h3><ul>
+        <li>Python</li><li>Applications web &amp; mobiles</li><li>Flask, PySide6</li><li>Pack Office</li></ul></div>
+    </div>
+
+    <div class="head reveal" style="margin-top:64px"><small>Formation</small><h2>Diplômes</h2></div>
+    <div class="edu">
+      <div class="ed reveal"><span class="when">2021 – 2022</span><h3>Diplôme d'Agronomie Approfondie – Ingénieur agro-pédologue</h3><p>ESA, INP-HB Yamoussoukro · Bac+5, mention Bien</p></div>
+      <div class="ed reveal"><span class="when">2020 – 2021</span><h3>Diplôme d'Agronomie Générale</h3><p>ESA, INP-HB Yamoussoukro · Bac+3, mention Bien</p></div>
+      <div class="ed reveal"><span class="when">2017 – 2019</span><h3>Classes préparatoires BCPST</h3><p>INP-HB Yamoussoukro · Bac+2</p></div>
+      <div class="ed reveal"><span class="when">2016 – 2017</span><h3>Baccalauréat série D</h3><p>Collège Albert Einstein, Yamoussoukro · mention Assez Bien</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div class="contact reveal">
+      <h2>Travaillons ensemble</h2>
+      <p>Un poste, une mission de terrain ou un projet de données agricoles ? Écrivez-moi.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:kouassia6001@gmail.com">✉ kouassia6001@gmail.com</a>
+        <a class="btn ghost" href="https://github.com/pinger1234" target="_blank" rel="noopener">GitHub @pinger1234</a>
+        <a class="btn ghost" href="assets/CV-KOUASSI-Kouadio-Aime.pdf" download>⬇ CV (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> KOUASSI Kouadio Aimé · Abidjan, Côte d'Ivoire</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.filters button').forEach(x => x.classList.toggle('on', x === b));
+    const f = b.dataset.f;
+    document.querySelectorAll('.card').forEach(c => c.classList.toggle('hide', f !== 'all' && !c.classList.contains(f)));
+  }));
+</script>
+</body>
+</html>
